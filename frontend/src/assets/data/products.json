@@ -1,0 +1,686 @@
+[
+  {
+    "id": "polycab-wire-1.5",
+    "name": "Polycab Single Core Wire 1.5 Sq.mm",
+    "brand": "Polycab",
+    "category": "Wires & Cables",
+    "short_description": "High-quality electrical wire for domestic and industrial applications",
+    "part_number": "PCB-1.5-100",
+    "spec_summary": "1.5 Sq.mm copper conductor, PVC insulation, 250V rated, 100m coils",
+    "images": [
+      "assets/images/wires-cables/wires-cables.svg"
+    ]
+  },
+    {
+    "id": "d-wire-1.5",
+    "name": "D Wire 1.5 Sq.mm",
+    "brand": "D",
+    "category": "Wires & Cables",
+    "short_description": "High-quality electrical wire for domestic and industrial applications",
+    "part_number": "PCB-1.5-100",
+    "spec_summary": "1.5 Sq.mm copper conductor, PVC insulation, 250V rated, 100m coils",
+    "images": [
+      "assets/images/wires-cables/wires-cables.svg"
+    ]
+  },
+  {
+    "id": "finolex-wire-2.5",
+    "name": "Finolex PVC Wire 2.5 Sq.mm",
+    "brand": "Finolex",
+    "category": "Wires & Cables",
+    "short_description": "Durable electrical wiring solution for residential and commercial use",
+    "part_number": "FLX-2.5-100",
+    "spec_summary": "2.5 Sq.mm copper conductor, 1100V insulation, 100m coils",
+    "images": [
+      "assets/images/wires-cables/wires-cables.svg"
+    ]
+  },
+  {
+    "id": "havells-wire-4",
+    "name": "Havells Life Line Wire 4 Sq.mm",
+    "brand": "Havells",
+    "category": "Wires & Cables",
+    "short_description": "Premium quality wire with enhanced durability",
+    "part_number": "HVL-4-100",
+    "spec_summary": "4 Sq.mm copper conductor, superior insulation, 100m rolls",
+    "images": [
+      "assets/images/wires-cables/wires-cables.svg"
+    ]
+  },
+  {
+    "id": "kei-cable-4sqmm",
+    "name": "KEI Flexible Cable 4 Sq.mm",
+    "brand": "KEI",
+    "category": "Wires & Cables",
+    "short_description": "Flexible wiring cable for appliances and equipment",
+    "part_number": "KEI-4-FLEX",
+    "spec_summary": "4 Sq.mm flexible copper, 750V insulation, excellent flexibility",
+    "images": [
+      "assets/images/wires-cables/wires-cables.svg"
+    ]
+  },
+  {
+    "id": "abb-acb-1600",
+    "name": "ABB Air Circuit Breaker 1600A",
+    "brand": "ABB",
+    "category": "Switchgear & Circuit Protection",
+    "short_description": "Industrial-grade circuit protection for high-capacity applications",
+    "part_number": "ABB-ACB-1600",
+    "spec_summary": "1600A rated, 3-pole, 415V AC, advanced protection features",
+    "images": [
+      "assets/images/switchgear/switchgear.svg"
+    ]
+  },
+  {
+    "id": "siemens-mccb-100",
+    "name": "Siemens MCCB 100A",
+    "brand": "Siemens",
+    "category": "Switchgear & Circuit Protection",
+    "short_description": "Molded case circuit breaker for motor and feeder protection",
+    "part_number": "SIE-MCCB-100",
+    "spec_summary": "100A, 3-pole, 415V, thermal and magnetic protection",
+    "images": [
+      "assets/images/switchgear/switchgear.svg"
+    ]
+  },
+  {
+    "id": "schneider-mcb-32",
+    "name": "Schneider iC60N MCB 32A",
+    "brand": "Schneider Electric",
+    "category": "Switchgear & Circuit Protection",
+    "short_description": "Single pole miniature circuit breaker for household and commercial use",
+    "part_number": "SCH-MCB-32",
+    "spec_summary": "32A, 230V, 10kA breaking capacity, Type C characteristic",
+    "images": [
+      "assets/images/switchgear/switchgear.svg"
+    ]
+  },
+  {
+    "id": "lt-dol-starter",
+    "name": "L&T DOL Starter 10A",
+    "brand": "L&T",
+    "category": "Switchgear & Circuit Protection",
+    "short_description": "Direct-on-line motor starter for industrial applications",
+    "part_number": "LT-DOL-10A",
+    "spec_summary": "10A rating, 3-phase 415V, thermal overload, compact design",
+    "images": [
+      "assets/images/switchgear/switchgear.svg"
+    ]
+  },
+  {
+    "id": "siemens-plc-s7-1200",
+    "name": "Siemens S7-1200 PLC",
+    "brand": "Siemens",
+    "category": "Industrial Automation & Control",
+    "short_description": "Compact programmable logic controller for industrial automation",
+    "part_number": "SIE-PLC-1200",
+    "spec_summary": "16 digital inputs, 16 outputs, Ethernet connectivity, scalable",
+    "images": [
+      "assets/images/automation/automation.svg"
+    ]
+  },
+  {
+    "id": "abb-inverter-afd",
+    "name": "ABB ACS380 Variable Frequency Drive",
+    "brand": "ABB",
+    "category": "Industrial Automation & Control",
+    "short_description": "Frequency converter for motor speed and torque control",
+    "part_number": "ABB-VFD-380",
+    "spec_summary": "0.37-160 kW range, 3-phase 400V, IP54 enclosure, EMC filter",
+    "images": [
+      "assets/images/automation/automation.svg"
+    ]
+  },
+  {
+    "id": "schneider-altivar",
+    "name": "Schneider ATV320 Drive 1.5kW",
+    "brand": "Schneider Electric",
+    "category": "Industrial Automation & Control",
+    "short_description": "Compact variable frequency drive for machine control",
+    "part_number": "SCH-VFD-1.5K",
+    "spec_summary": "1.5kW rated, 3-phase 400V, compact frame, web connectivity",
+    "images": [
+      "assets/images/automation/automation.svg"
+    ]
+  },
+  {
+    "id": "delta-plc-dvp",
+    "name": "Delta DVP12SA PLC",
+    "brand": "Delta",
+    "category": "Industrial Automation & Control",
+    "short_description": "Affordable compact controller for small to medium automation",
+    "part_number": "DELTA-PLC-DVP",
+    "spec_summary": "12 I/O points, 24V DC powered, built-in Ethernet, expandable",
+    "images": [
+      "assets/images/automation/automation.svg"
+    ]
+  },
+  {
+    "id": "philips-led-bulb-9w",
+    "name": "Philips LED Bulb 9W Warm White",
+    "brand": "Philips",
+    "category": "Lighting & Wiring Devices",
+    "short_description": "Energy-efficient LED bulb for residential lighting",
+    "part_number": "PHL-LED-9W",
+    "spec_summary": "9W LED, 650 lumens, 2700K warm white, E27 base, 25,000 hours life",
+    "images": [
+      "assets/images/lighting/lighting.svg"
+    ]
+  },
+  {
+    "id": "bajaj-led-bulb-15w",
+    "name": "Bajaj LED Bulb 15W Cool White",
+    "brand": "Bajaj",
+    "category": "Lighting & Wiring Devices",
+    "short_description": "Bright LED bulb for commercial and industrial spaces",
+    "part_number": "BAJ-LED-15W",
+    "spec_summary": "15W LED, 1200 lumens, 6500K cool white, E27 base, high efficiency",
+    "images": [
+      "assets/images/lighting/lighting.svg"
+    ]
+  },
+  {
+    "id": "havells-switch-1way",
+    "name": "Havells 1-Way Electrical Switch",
+    "brand": "Havells",
+    "category": "Lighting & Wiring Devices",
+    "short_description": "Durable modular electrical switch for home and commercial",
+    "part_number": "HVL-SW-1WAY",
+    "spec_summary": "10A 250V, modular design, corrosion-resistant, elegant finish",
+    "images": [
+      "assets/images/lighting/lighting.svg"
+    ]
+  },
+  {
+    "id": "legrand-switch-2way",
+    "name": "Legrand 2-Way Switch 16A",
+    "brand": "Legrand",
+    "category": "Lighting & Wiring Devices",
+    "short_description": "Premium 2-way switch for complex wiring circuits",
+    "part_number": "LEG-SW-2WAY",
+    "spec_summary": "16A 250V, brass contact, fire-resistant material, modern design",
+    "images": [
+      "assets/images/lighting/lighting.svg"
+    ]
+  },
+  {
+    "id": "siemens-motor-3hp",
+    "name": "Siemens 3 HP AC Induction Motor",
+    "brand": "Siemens",
+    "category": "Electric Motors",
+    "short_description": "Industrial-grade motor with high efficiency and reliability",
+    "part_number": "SIE-MTR-3HP",
+    "spec_summary": "3 HP, 4-pole, 1440 RPM, 415V 3-phase, IE3 efficiency class, 7.5A rated",
+    "images": [
+      "assets/images/motors/motors.svg"
+    ]
+  },
+  {
+    "id": "crompton-motor-2hp",
+    "name": "Crompton 2 HP AC Motor",
+    "brand": "Crompton",
+    "category": "Electric Motors",
+    "short_description": "Efficient induction motor for pumps and compressors",
+    "part_number": "CRM-MTR-2HP",
+    "spec_summary": "2 HP, 4-pole, 1440 RPM, 415V 3-phase, cast iron body",
+    "images": [
+      "assets/images/motors/motors.svg"
+    ]
+  },
+  {
+    "id": "bharat-bijlee-motor-5hp",
+    "name": "Bharat Bijlee 5 HP Motor",
+    "brand": "Bharat Bijlee",
+    "category": "Electric Motors",
+    "short_description": "Robust motor for heavy-duty industrial applications",
+    "part_number": "BBL-MTR-5HP",
+    "spec_summary": "5 HP, 4-pole, 1440 RPM, 415V 3-phase, IE2 efficiency, ball bearing",
+    "images": [
+      "assets/images/motors/motors.svg"
+    ]
+  },
+  {
+    "id": "kirloskar-motor-1hp",
+    "name": "Kirloskar 1 HP Electric Motor",
+    "brand": "Kirloskar",
+    "category": "Electric Motors",
+    "short_description": "Reliable motor for agricultural and domestic applications",
+    "part_number": "KLS-MTR-1HP",
+    "spec_summary": "1 HP, 4-pole, 1440 RPM, 230V/415V switchable, robust construction",
+    "images": [
+      "assets/images/motors/motors.svg"
+    ]
+  },
+  {
+    "id": "sew-gear-motor",
+    "name": "SEW Eurodrive Gear Motor 0.5kW",
+    "brand": "SEW Eurodrive",
+    "category": "Electric Motors",
+    "short_description": "Precision geared motor for conveyor and lifting applications",
+    "part_number": "SEW-GEAR-0.5K",
+    "spec_summary": "0.5kW output, helical gear, 1380 RPM input, IP55 protected, low noise",
+    "images": [
+      "assets/images/motors/motors.svg"
+    ]
+  },
+  {
+    "id": "weg-servo-motor",
+    "name": "WEG Servo Motor 1kW",
+    "brand": "WEG",
+    "category": "Electric Motors",
+    "short_description": "High-precision servo motor for precision positioning",
+    "part_number": "WEG-SERVO-1K",
+    "spec_summary": "1kW rated, 3000 RPM, 415V 3-phase, built-in encoder, IP55",
+    "images": [
+      "assets/images/motors/motors.svg"
+    ]
+  },
+  {
+    "id": "3m-safety-helmet",
+    "name": "3M Safety Helmet Yellow",
+    "brand": "3M",
+    "category": "Safety Products",
+    "short_description": "Hard hat with suspension system for head protection",
+    "part_number": "3M-HELMET-YLW",
+    "spec_summary": "ANSI Z89.1 Type 1 compliant, 4-point suspension, lightweight ABS shell",
+    "images": [
+      "assets/images/safety/safety.svg"
+    ]
+  },
+  {
+    "id": "udyogi-helmet-orange",
+    "name": "Udyogi Safety Helmet Orange",
+    "brand": "Udyogi",
+    "category": "Safety Products",
+    "short_description": "Affordable safety helmet for construction workers",
+    "part_number": "UDY-HELMET-ORG",
+    "spec_summary": "ABS shell, comfortable padding, ventilation holes, ANSI certified",
+    "images": [
+      "assets/images/safety/safety.svg"
+    ]
+  },
+  {
+    "id": "karam-helmet-blue",
+    "name": "Karam Safety Helmet Blue",
+    "brand": "Karam",
+    "category": "Safety Products",
+    "short_description": "Durable safety helmet with excellent impact resistance",
+    "part_number": "KAR-HELMET-BLU",
+    "spec_summary": "Fiberglass composite shell, chin strap included, ratchet suspension",
+    "images": [
+      "assets/images/safety/safety.svg"
+    ]
+  },
+  {
+    "id": "honeywell-safety-goggles",
+    "name": "Honeywell Clear Safety Goggles",
+    "brand": "Honeywell",
+    "category": "Safety Products",
+    "short_description": "Eye protection for chemical splash and dust hazards",
+    "part_number": "HNW-GOGGLE-CLR",
+    "spec_summary": "Indirect venting, clear polycarbonate lens, ANSI Z87.1 certified, PVC frame",
+    "images": [
+      "assets/images/safety/safety.svg"
+    ]
+  },
+  {
+    "id": "3m-face-shield",
+    "name": "3M Face Shield",
+    "brand": "3M",
+    "category": "Safety Products",
+    "short_description": "Full face protection against chemical splashes and impacts",
+    "part_number": "3M-SHIELD-FS",
+    "spec_summary": "Polycarbonate lens, headgear with ratchet adjustment, lightweight",
+    "images": [
+      "assets/images/safety/safety.svg"
+    ]
+  },
+  {
+    "id": "ansell-gloves-industrial",
+    "name": "Ansell Industrial Work Gloves",
+    "brand": "Ansell",
+    "category": "Safety Products",
+    "short_description": "Heavy-duty protective gloves for industrial handling",
+    "part_number": "ANS-GLOVE-IND",
+    "spec_summary": "Cotton lining, nitrile coated palm, oil and water resistant, sizes M-XL",
+    "images": [
+      "assets/images/safety/safety.svg"
+    ]
+  },
+  {
+    "id": "honeywell-gloves-electrical",
+    "name": "Honeywell Electrical Work Gloves",
+    "brand": "Honeywell",
+    "category": "Safety Products",
+    "short_description": "Insulated gloves for electrical work and high-voltage protection",
+    "part_number": "HNW-GLOVE-ELEC",
+    "spec_summary": "Class 0 rated, 1000V protection, comfortable fit, leather palm",
+    "images": [
+      "assets/images/safety/safety.svg"
+    ]
+  },
+  {
+    "id": "karam-gloves-multipurpose",
+    "name": "Karam Multipurpose Safety Gloves",
+    "brand": "Karam",
+    "category": "Safety Products",
+    "short_description": "Versatile gloves for general industrial work",
+    "part_number": "KAR-GLOVE-MULTI",
+    "spec_summary": "PU coated, anti-slip, reinforced palm, durable synthetic lining",
+    "images": [
+      "assets/images/safety/safety.svg"
+    ]
+  },
+  {
+    "id": "3m-n95-mask",
+    "name": "3M N95 Particulate Respirator",
+    "brand": "3M",
+    "category": "Safety Products",
+    "short_description": "Respiratory protection against particles and dust",
+    "part_number": "3M-N95-8210",
+    "spec_summary": "N95 rated, pre-formed cup, exhalation valve, silicone-free, 95% filtration",
+    "images": [
+      "assets/images/safety/safety.svg"
+    ]
+  },
+  {
+    "id": "honeywell-respirator",
+    "name": "Honeywell FFP2 Respirator Mask",
+    "brand": "Honeywell",
+    "category": "Safety Products",
+    "short_description": "EU standard particle respirator for dust and mist protection",
+    "part_number": "HNW-FFP2",
+    "spec_summary": "FFP2 rated, adjustable head straps, comfortable nose clip, reusable",
+    "images": [
+      "assets/images/safety/safety.svg"
+    ]
+  },
+  {
+    "id": "liberty-safety-shoes",
+    "name": "Liberty Steel Toe Safety Shoes",
+    "brand": "Liberty",
+    "category": "Safety Products",
+    "short_description": "Protective footwear with steel toe cap and oil resistance",
+    "part_number": "LBT-SHOE-ST",
+    "spec_summary": "Steel toe cap, oil/acid resistant sole, breathable mesh lining, IS 9319 certified",
+    "images": [
+      "assets/images/safety/safety.svg"
+    ]
+  },
+  {
+    "id": "bata-safety-shoes",
+    "name": "Bata Industrials Safety Shoes",
+    "brand": "Bata Industrials",
+    "category": "Safety Products",
+    "short_description": "Comfortable and durable industrial safety shoes",
+    "part_number": "BAT-SHOE-IND",
+    "spec_summary": "Steel toe and mid-sole, slip-resistant, shock-absorbing sole, all sizes",
+    "images": [
+      "assets/images/safety/safety.svg"
+    ]
+  },
+  {
+    "id": "hillson-safety-shoes",
+    "name": "Hillson Steeltoe Safety Shoes",
+    "brand": "Hillson",
+    "category": "Safety Products",
+    "short_description": "Heavy-duty safety footwear for extreme conditions",
+    "part_number": "HLS-SHOE-STL",
+    "spec_summary": "Heat-resistant sole, steel toe and heel, ergonomic design, waterproof",
+    "images": [
+      "assets/images/safety/safety.svg"
+    ]
+  },
+  {
+    "id": "dupont-coveralls",
+    "name": "DuPont Tyvek Protective Coveralls",
+    "brand": "DuPont",
+    "category": "Safety Products",
+    "short_description": "Full-body protection against chemical splash and dust",
+    "part_number": "DUP-COVER-TVK",
+    "spec_summary": "Non-woven Tyvek fabric, elastic cuffs, front zipper, one-size-fits-all",
+    "images": [
+      "assets/images/safety/safety.svg"
+    ]
+  },
+  {
+    "id": "karam-reflective-vest",
+    "name": "Karam High Visibility Reflective Vest",
+    "brand": "Karam",
+    "category": "Safety Products",
+    "short_description": "High-visibility safety vest for traffic and hazard zone work",
+    "part_number": "KAR-VEST-HI-VIS",
+    "spec_summary": "Fluorescent orange, reflective stripes, lightweight, adjustable size",
+    "images": [
+      "assets/images/safety/safety.svg"
+    ]
+  },
+  {
+    "id": "hp-laptop-14",
+    "name": "HP 14 Inch Laptop Core i5",
+    "brand": "HP",
+    "category": "IT Products",
+    "short_description": "Reliable laptop for business and everyday computing",
+    "part_number": "HP-14-i5",
+    "spec_summary": "Intel Core i5-1135G7, 8GB RAM, 256GB SSD, Windows 11, HD display",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "dell-laptop-15",
+    "name": "Dell Inspiron 15 Laptop",
+    "brand": "Dell",
+    "category": "IT Products",
+    "short_description": "15-inch business laptop with solid performance",
+    "part_number": "DELL-15-i7",
+    "spec_summary": "Intel Core i7, 16GB RAM, 512GB SSD, Windows 11, FHD display",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "lenovo-laptop-14",
+    "name": "Lenovo ThinkPad E14 Laptop",
+    "brand": "Lenovo",
+    "category": "IT Products",
+    "short_description": "Professional ultrabook for business professionals",
+    "part_number": "LNV-TP-E14",
+    "spec_summary": "Intel Core i5, 8GB RAM, 256GB SSD, Windows 11 Pro, lightweight",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "acer-aspire-15",
+    "name": "Acer Aspire 15 Budget Laptop",
+    "brand": "Acer",
+    "category": "IT Products",
+    "short_description": "Affordable 15-inch laptop for casual use and office work",
+    "part_number": "ACR-ASP-15",
+    "spec_summary": "AMD Ryzen 5, 8GB RAM, 256GB SSD, Windows 11, IPS display",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "dell-desktop-i7",
+    "name": "Dell OptiPlex 7090 Desktop",
+    "brand": "Dell",
+    "category": "IT Products",
+    "short_description": "Business-class desktop computer with high performance",
+    "part_number": "DELL-7090",
+    "spec_summary": "Intel Core i7-11700, 16GB RAM, 512GB SSD, Windows 10 Pro, 3-year warranty",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "hp-desktop-i5",
+    "name": "HP EliteDesk 800 G6 Desktop",
+    "brand": "HP",
+    "category": "IT Products",
+    "short_description": "Compact and energy-efficient business desktop",
+    "part_number": "HP-ED800",
+    "spec_summary": "Intel Core i5, 8GB RAM, 256GB SSD, Windows 10 Pro, small form factor",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "hp-printer-m404",
+    "name": "HP LaserJet Pro M404n Printer",
+    "brand": "HP",
+    "category": "IT Products",
+    "short_description": "Network monochrome laser printer for office use",
+    "part_number": "HP-M404N",
+    "spec_summary": "40 PPM speed, 250-sheet tray, Ethernet, USB, 250,000 page monthly volume",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "canon-printer-lbp",
+    "name": "Canon imageCLASS LBP664Cw Printer",
+    "brand": "Canon",
+    "category": "IT Products",
+    "short_description": "Compact color laser printer for small office use",
+    "part_number": "CAN-LBP664CW",
+    "spec_summary": "33 PPM color/mono, 250-sheet tray, wireless, mobile printing support",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "epson-printer-workforce",
+    "name": "Epson WorkForce Pro WF-C5790 Printer",
+    "brand": "Epson",
+    "category": "IT Products",
+    "short_description": "High-volume inkjet printer for business documents",
+    "part_number": "EPS-WF-C5790",
+    "spec_summary": "50 PPM, 4-color printing, high capacity ink cartridges, networked",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "cisco-router-2911",
+    "name": "Cisco 2911 Integrated Services Router",
+    "brand": "Cisco",
+    "category": "IT Products",
+    "short_description": "Enterprise-grade router for network connectivity",
+    "part_number": "CISCO-2911",
+    "spec_summary": "3 built-in Gigabit Ethernet ports, supporting up to 200 Mbps throughput",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "tp-link-router-ax",
+    "name": "TP-Link AX1500 WiFi 6 Router",
+    "brand": "TP-Link",
+    "category": "IT Products",
+    "short_description": "Modern WiFi 6 router for high-speed home and office networks",
+    "part_number": "TPL-AX1500",
+    "spec_summary": "WiFi 6, 1.5 Gbps, 4 Gigabit ports, OFDMA technology, easy setup",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "dlink-switch-24port",
+    "name": "D-Link 24-Port Gigabit Switch",
+    "brand": "D-Link",
+    "category": "IT Products",
+    "short_description": "Managed network switch for large enterprise networks",
+    "part_number": "DLINK-DGS-1024D",
+    "spec_summary": "24 Gigabit ports, plug-and-play, rack-mountable, metal housing",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "logitech-mouse-m705",
+    "name": "Logitech M705 Wireless Mouse",
+    "brand": "Logitech",
+    "category": "IT Products",
+    "short_description": "Wireless mouse with comfort grip for extended use",
+    "part_number": "LOG-M705",
+    "spec_summary": "2.4GHz wireless, 3-year battery life, USB unifying receiver, 1000 DPI",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "hp-keyboard-wireless",
+    "name": "HP Wireless Keyboard and Mouse Combo",
+    "brand": "HP",
+    "category": "IT Products",
+    "short_description": "Matching keyboard and mouse set for office productivity",
+    "part_number": "HP-KBD-MSE-COM",
+    "spec_summary": "2.4GHz wireless, low-profile keys, ergonomic mouse, USB receiver",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "dell-usb-hub",
+    "name": "Dell USB-C 3.1 Hub",
+    "brand": "Dell",
+    "category": "IT Products",
+    "short_description": "Universal hub with multiple USB ports and HDMI output",
+    "part_number": "DELL-USB-HUB",
+    "spec_summary": "USB-C 3.1, 7 USB ports, HDMI 4K output, SD card reader",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "zebronics-webcam-hd",
+    "name": "Zebronics Zeb-USB-HD Webcam",
+    "brand": "Zebronics",
+    "category": "IT Products",
+    "short_description": "HD webcam for video conferencing and streaming",
+    "part_number": "ZEB-CAM-HD",
+    "spec_summary": "720p HD, USB 2.0, built-in microphone, fixed focus, clip mount",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "seagate-hdd-2tb",
+    "name": "Seagate Barracuda 2TB HDD",
+    "brand": "Seagate",
+    "category": "IT Products",
+    "short_description": "Storage drive for desktop and external backup",
+    "part_number": "STG-2TB-SATA",
+    "spec_summary": "2TB capacity, 7200 RPM, 256MB cache, 6Gbps SATA, 2-year warranty",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "western-digital-ssd-1tb",
+    "name": "Western Digital Blue SSD 1TB",
+    "brand": "Western Digital",
+    "category": "IT Products",
+    "short_description": "Fast solid-state drive for system and application storage",
+    "part_number": "WD-BLUE-SSD-1T",
+    "spec_summary": "1TB capacity, 560MB/s read speed, SATA 6Gbps, 5-year warranty",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  },
+  {
+    "id": "kingston-usb-32gb",
+    "name": "Kingston DataTraveler 32GB USB Drive",
+    "brand": "Kingston",
+    "category": "IT Products",
+    "short_description": "Portable USB drive for data transfer and backup",
+    "part_number": "KIN-DT-32GB",
+    "spec_summary": "32GB capacity, USB 3.0, 100MB/s read speed, compact design",
+    "images": [
+      "assets/images/it-products/it-products.svg"
+    ]
+  }
+]

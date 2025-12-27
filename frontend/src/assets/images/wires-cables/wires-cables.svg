@@ -1,0 +1,28 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#FF6B6B;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#EE5A6F;stop-opacity:1" />
+      </linearGradient>
+    </defs>
+    <rect width="400" height="300" fill="url(#grad1)"/>
+    <circle cx="80" cy="80" r="45" fill="rgba(255,255,255,0.2)"/>
+    <circle cx="340" cy="220" r="55" fill="rgba(255,255,255,0.15)"/>
+    
+    <!-- Cable coil -->
+    <g transform="translate(200, 100)">
+      <circle cx="0" cy="0" r="35" fill="none" stroke="white" stroke-width="4" opacity="0.9"/>
+      <circle cx="0" cy="0" r="28" fill="none" stroke="white" stroke-width="4" opacity="0.7"/>
+      <circle cx="0" cy="0" r="21" fill="none" stroke="white" stroke-width="3" opacity="0.5"/>
+      <circle cx="0" cy="0" r="14" fill="none" stroke="white" stroke-width="2" opacity="0.3"/>
+    </g>
+    
+    <!-- Cable connectors -->
+    <rect x="120" y="150" width="16" height="28" rx="2" fill="white" opacity="0.8"/>
+    <rect x="264" y="150" width="16" height="28" rx="2" fill="white" opacity="0.8"/>
+    <line x1="128" y1="178" x2="272" y2="178" stroke="white" stroke-width="2" opacity="0.6"/>
+    
+    <text x="50%" y="75%" font-size="20" fill="white" text-anchor="middle" font-weight="600">Wires, Cables &amp;</text>
+    <text x="50%" y="92%" font-size="20" fill="white" text-anchor="middle" font-weight="600">Electrical Components</text>
+    <text x="50%" y="105%" font-size="12" fill="rgba(255,255,255,0.8)" text-anchor="middle">Polycab, Finolex, Havells, KEI</text>
+  </svg>

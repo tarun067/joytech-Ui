@@ -1,50 +1,47 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Static Web App Constitution
+
+## Purpose
+Provide the bare-minimum, opinionated rules and requirements for a static web app built from this template. Keep builds deterministic, deployments simple, and runtime surface minimal.
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+- **Simplicity:** The app is static assets only (HTML, CSS, JS, images, fonts). No server-side runtime required.
+- **Deterministic builds:** Reproducible output from a single build command.
+- **Progressive Enhancement & Accessibility:** Content must be usable without JavaScript where feasible; follow basic WCAG contrast and semantics.
+- **Performance-first:** Optimize for fast first-contentful-paint; minimize bundle sizes and use caching-friendly filenames.
+- **Secure-by-default:** Avoid exposing secrets; recommend security headers at CDN/host level (CSP, HSTS, X-Frame-Options).
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+## Minimal Requirements
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+- **Directory layout:** `index.html`, `assets/` (css/, js/, images/), `public/` (if used for static copy)
+- **Build command:** single reproducible command (example: `npm run build` → outputs to `dist/`)
+- **Dev server:** lightweight local server for development (example: `npm run dev`)
+- **Entry points:** one canonical `index.html` for single-page apps or static site pages
+- **Routing:** client-side routing must fallback to `index.html` (config for host/CI)
+- **Metadata:** include title, description, and required meta tags for SEO and social previews
+- **Assets:** hashed filenames for cache busting in production builds
+- **CI:** build + artifact publish step; optional deploy step to chosen static host (Netlify, Vercel, GitHub Pages, S3+CloudFront)
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+## Quality & Tests (Bare Minimum)
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+- **Linting:** HTML/CSS/JS linters configured (run via `npm run lint`)
+- **Smoke check:** build must produce `index.html` and any referenced assets
+- **Link check (optional):** catch broken internal links before deploy
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Security & Privacy
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+- No credentials or secrets in repo. Secrets only via CI environment variables and host settings.
+- Use HTTPS for all asset hosting and enforce secure headers at the CDN/host level.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Development Workflow
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+- Work in feature branches. Open PRs for changes to template or app content.
+- CI must run `npm ci`, `npm run build`, and basic lint/tests on PRs.
+- Merging to `main` triggers a production build and deployment if configured.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+- Amendments require a PR that updates this file and a successful CI run.
+- Small changes (typos, docs) can be merged after one approving review; changes to build or deploy require two approvals.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-26 | **Last Amended**: 2025-12-26

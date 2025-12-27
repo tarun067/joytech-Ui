@@ -1,0 +1,268 @@
+<section class="hero">
+  <div class="container">
+    <h1>Joytech Gear</h1>
+    <p>Trusted supplier of Electrical Products, Electric Motors, IT Products & Safety Equipment</p>
+    <p class="subtitle">PAN India supply | Quick turnaround | Technical support | Competitive pricing</p>
+  </div>
+</section>
+
+<section class="categories">
+  <div class="container">
+    <h2>Product Categories</h2>
+    <div class="category-grid">
+      <div *ngFor="let cat of categories; trackBy: trackById" class="category-card">
+        <div class="category-image">
+          <img [src]="cat.image" [alt]="cat.name" class="category-img real-img" />
+        </div>
+        <div class="category-content">
+          <h3 class="category-title">{{ cat.name }}</h3>
+          <div class="category-products" *ngIf="cat.productTypes">
+            <span *ngFor="let prod of cat.productTypes.slice(0, 3); let last = last">
+              {{ prod }}<span *ngIf="!last"> · </span>
+            </span>
+          </div>
+          <div class="category-footer">
+            <button class="view-all-brands-btn" (click)="openAllBrandsModal(cat)" *ngIf="cat.brands && cat.brands.length > 0">
+              View {{ cat.brands.length }} Brands →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div *ngIf="categories.length === 0" class="no-data">
+      <p>Loading categories...</p>
+    </div>
+  </div>
+</section>
+
+<!-- Brand Modal / Products Overlay -->
+<div class="brand-modal-overlay" *ngIf="showBrandModal" (click)="closeBrandModal()">
+  <div class="brand-modal-content" (click)="$event.stopPropagation()">
+    <button class="modal-close" (click)="closeBrandModal()">×</button>
+    
+    <div class="modal-header" *ngIf="selectedBrand && selectedCategoryForBrand">
+      <h2>{{ selectedBrand.name }}</h2>
+      <p class="modal-category">{{ selectedCategoryForBrand.name }}</p>
+      <p class="product-count">{{ brandProducts.length }} products</p>
+    </div>
+
+    <div class="modal-products-grid">
+      <div *ngFor="let product of paginatedProducts" class="product-card">
+        <div class="product-image" *ngIf="product.images && product.images.length > 0">
+          <img [src]="product.images[0]" [alt]="product.name" />
+        </div>
+        <div class="product-image placeholder" *ngIf="!product.images || product.images.length === 0">
+          <span>No Image</span>
+        </div>
+        <div class="product-info">
+          <h4 class="product-name">{{ product.name }}</h4>
+          <p class="product-brand">{{ product.brand }}</p>
+          <p class="product-part">{{ product.part_number }}</p>
+          <p class="product-desc">{{ product.spec_summary }}</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pagination -->
+    <div class="modal-pagination" *ngIf="totalPages > 1">
+      <button class="pagination-btn" [disabled]="currentPage === 1" (click)="goToPage(currentPage - 1)">← Prev</button>
+      <span *ngFor="let page of pageNumbers" 
+            class="pagination-num"
+            [class.active]="page === currentPage"
+            (click)="goToPage(page)">
+        {{ page }}
+      </span>
+      <button class="pagination-btn" [disabled]="currentPage === totalPages" (click)="goToPage(currentPage + 1)">Next →</button>
+    </div>
+  </div>
+</div>
+
+<!-- All Brands Modal -->
+<div class="all-brands-modal-overlay" *ngIf="showAllBrandsModal" (click)="closeAllBrandsModal()">
+  <div class="all-brands-modal-content" (click)="$event.stopPropagation()">
+    <button class="modal-close" (click)="closeAllBrandsModal()">×</button>
+    
+    <div class="modal-header" *ngIf="allBrandsCategorySelected">
+      <h2>All Brands</h2>
+      <p class="modal-category">{{ allBrandsCategorySelected.name }}</p>
+    </div>
+
+    <div class="all-brands-grid">
+      <button *ngFor="let brand of allBrandsInCategory" 
+              class="brand-card-large"
+              (click)="onBrandSelectFromList(brand, allBrandsCategorySelected!)">
+        <div class="brand-logo-container">
+          <img [src]="getBrandLogoPath(brand.name)" [alt]="brand.name" class="brand-logo" />
+        </div>
+        <h3>{{ brand.name }}</h3>
+        <p class="brand-count-text">{{ brand.productCount || 0 }} Products</p>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Brand Products Modal / Ecommerce View -->
+<div class="brand-products-modal-overlay" *ngIf="showBrandProductsModal" (click)="closeBrandProductsModal()">
+  <div class="brand-products-modal-content" (click)="$event.stopPropagation()">
+    <button class="modal-close" (click)="closeBrandProductsModal()">×</button>
+    
+    <div class="modal-header" *ngIf="selectedBrandForProducts && selectedCategoryForBrandProducts">
+      <div class="header-top">
+        <div>
+          <h2>{{ selectedBrandForProducts.name }}</h2>
+          <p class="modal-category">{{ selectedCategoryForBrandProducts.name }}</p>
+          <p class="product-count">{{ filteredBrandProducts.length }} of {{ brandProductsFiltered.length }} products</p>
+        </div>
+        <button class="back-btn" (click)="showBrandProductsModal = false; showAllBrandsModal = true;">← Back to Brands</button>
+      </div>
+    </div>
+
+    <!-- Filters Section (Ecommerce Style) -->
+    <div class="modal-filters">
+      <div class="filter-search">
+        <input type="text" 
+               placeholder="Search by name, part number..." 
+               [(ngModel)]="searchQuery"
+               (ngModelChange)="applyFilters()"
+               class="search-input">
+      </div>
+
+      <div class="filter-options">
+        <div class="filter-group">
+          <label>Filter by Type:</label>
+          <select [(ngModel)]="selectedFilterSpec" (ngModelChange)="applyFilters()" class="filter-select">
+            <option value="">All Types</option>
+            <option *ngFor="let spec of uniqueSpecs" [value]="spec">{{ spec }}</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label>Sort by:</label>
+          <select [(ngModel)]="sortBy" (ngModelChange)="applyFilters()" class="filter-select">
+            <option value="name">Name (A-Z)</option>
+            <option value="count">Relevance</option>
+          </select>
+        </div>
+
+        <button class="clear-filters-btn" *ngIf="searchQuery || selectedFilterSpec" (click)="clearFilters()">
+          Clear Filters
+        </button>
+      </div>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="modal-products-grid" *ngIf="filteredBrandProducts.length > 0">
+      <div *ngFor="let product of filteredBrandProducts" class="product-card-ecommerce">
+        <div class="product-image" *ngIf="product.images && product.images.length > 0">
+          <img [src]="product.images[0]" [alt]="product.name" />
+        </div>
+        <div class="product-image placeholder" *ngIf="!product.images || product.images.length === 0">
+          <span>📦</span>
+        </div>
+        <div class="product-info-ecommerce">
+          <h4 class="product-name">{{ product.name }}</h4>
+          <p class="product-part">Part #: {{ product.part_number }}</p>
+          <p class="product-desc">{{ product.spec_summary }}</p>
+          <div class="product-actions">
+            <button class="contact-btn email-btn" 
+                    (click)="window.location.href = 'mailto:info@joytech.com?subject=Inquiry: ' + product.name + ' (' + product.part_number + ')'">
+              Email
+            </button>
+            <a class="contact-btn whatsapp-btn" 
+               [href]="'https://wa.me/?text=Hi, I am interested in ' + product.name + ' (' + product.part_number + '). Can you provide pricing?'"
+               target="_blank">
+              WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- No Results -->
+    <div class="no-results" *ngIf="filteredBrandProducts.length === 0">
+      <p>No products found matching your filters.</p>
+      <button class="clear-btn" (click)="clearFilters()">Clear Filters</button>
+    </div>
+  </div>
+</div>
+
+<section class="featured-brands">
+  <div class="container">
+    <h2>Featured Brands by Category</h2>
+    
+    <!-- Category Filter Tabs -->
+    <div class="category-tabs" *ngIf="categoriesWithBrands.length > 0">
+      <button 
+        *ngFor="let cat of categoriesWithBrands; trackBy: trackById"
+        class="category-tab"
+        [class.active]="selectedCategory?.id === cat.id"
+        (click)="selectCategory(cat)">
+        <span class="tab-icon">{{ getCategoryIcon(cat.name) }}</span>
+        <span class="tab-name">{{ cat.name }}</span>
+      </button>
+    </div>
+
+    <!-- Brands Carousel -->
+    <div class="carousel-container" *ngIf="selectedCategory; else loadingTemplate">
+      <button class="nav-button left" [disabled]="!canScrollLeft" (click)="scrollCarousel('left')">
+        <span class="arrow">❮</span>
+      </button>
+
+      <div class="carousel-wrapper">
+        <div 
+          class="carousel"
+          #brandCarousel
+          [style.transform]="'translateX(' + (-carouselPosition) + 'px)'">
+          <div 
+            *ngFor="let brand of filteredBrands; trackBy: trackById"
+            class="brand-item"
+            (click)="onBrandSelectFromList(brand, selectedCategory!)">
+            <div class="brand-card">
+              <div class="brand-logo-carousel">
+                <img [src]="getBrandLogoPath(brand.name)" [alt]="brand.name" />
+              </div>
+              <div class="brand-info">
+                <p class="brand-name">{{ brand.name }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="nav-button right" [disabled]="!canScrollRight" (click)="scrollCarousel('right')">
+        <span class="arrow">❯</span>
+      </button>
+    </div>
+
+    <ng-template #loadingTemplate>
+      <div class="loading-skeleton">
+        <div class="skeleton-line"></div>
+        <div class="skeleton-line" style="width: 80%;"></div>
+      </div>
+    </ng-template>
+  </div>
+</section>
+
+<section class="info">
+  <div class="container">
+    <h2>Why Choose Joytech Gear?</h2>
+    <div class="benefits">
+      <div class="benefit">
+        <h4>Genuine Products</h4>
+        <p>Authentic products from reputed brands delivered reliably.</p>
+      </div>
+      <div class="benefit">
+        <h4>Competitive Pricing</h4>
+        <p>Best prices for bulk orders with assured quality.</p>
+      </div>
+      <div class="benefit">
+        <h4>Technical Support</h4>
+        <p>Expert assistance for product selection and requirements.</p>
+      </div>
+      <div class="benefit">
+        <h4>Quick Delivery</h4>
+        <p>Fast turnaround across India with reliable logistics.</p>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local

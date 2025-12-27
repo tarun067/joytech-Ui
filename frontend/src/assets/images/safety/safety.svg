@@ -1,0 +1,33 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="grad6" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#F38181;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#E06666;stop-opacity:1" />
+      </linearGradient>
+    </defs>
+    <rect width="400" height="300" fill="url(#grad6)"/>
+    <circle cx="100" cy="80" r="40" fill="rgba(255,255,255,0.2)"/>
+    <circle cx="320" cy="220" r="50" fill="rgba(255,255,255,0.15)"/>
+    
+    <!-- Safety gear illustration -->
+    <g transform="translate(140, 80)">
+      <!-- Helmet -->
+      <path d="M 15 0 Q 10 5 10 12 L 40 12 Q 40 5 35 0 Z" fill="white" opacity="0.9"/>
+      <rect x="5" y="12" width="40" height="2" fill="white" opacity="0.8"/>
+      
+      <!-- Goggles -->
+      <circle cx="25" cy="25" r="6" fill="white" opacity="0.85"/>
+      
+      <!-- Gloves -->
+      <rect x="2" y="32" width="8" height="12" fill="white" opacity="0.85" rx="1"/>
+      <rect x="34" y="32" width="8" height="12" fill="white" opacity="0.85" rx="1"/>
+      
+      <!-- Safety shoes indicator -->
+      <rect x="8" y="46" width="8" height="4" fill="white" opacity="0.8" rx="1"/>
+      <rect x="28" y="46" width="8" height="4" fill="white" opacity="0.8" rx="1"/>
+    </g>
+    
+    <text x="50%" y="75%" font-size="20" fill="white" text-anchor="middle" font-weight="600">Safety Products</text>
+    <text x="50%" y="92%" font-size="20" fill="white" text-anchor="middle" font-weight="600">&amp; Protective Gear</text>
+    <text x="50%" y="105%" font-size="12" fill="rgba(255,255,255,0.8)" text-anchor="middle">Helmets, Gloves, Shoes, Masks</text>
+  </svg>

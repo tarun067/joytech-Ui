@@ -1,0 +1,42 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#FFA502;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#FF8C00;stop-opacity:1" />
+      </linearGradient>
+    </defs>
+    <rect width="400" height="300" fill="url(#grad4)"/>
+    <circle cx="80" cy="70" r="45" fill="rgba(255,255,255,0.2)"/>
+    <circle cx="340" cy="220" r="55" fill="rgba(255,255,255,0.15)"/>
+    
+    <!-- Light Bulb -->
+    <g transform="translate(80, 60)">
+      <!-- Bulb glass -->
+      <ellipse cx="25" cy="30" rx="20" ry="25" fill="white" opacity="0.95"/>
+      <ellipse cx="25" cy="30" rx="18" ry="23" fill="#FFEB3B" opacity="0.8"/>
+      <!-- Filament glow -->
+      <circle cx="25" cy="28" r="12" fill="#FFF9C4" opacity="0.6"/>
+      <!-- Base -->
+      <rect x="20" y="54" width="10" height="8" fill="white" opacity="0.9" rx="1"/>
+      <rect x="18" y="62" width="14" height="3" fill="#888" opacity="0.9"/>
+    </g>
+    
+    <!-- Wall Socket/Switch -->
+    <g transform="translate(240, 80)">
+      <!-- Plate -->
+      <rect x="0" y="0" width="50" height="60" fill="white" opacity="0.95" rx="3"/>
+      <rect x="3" y="3" width="44" height="54" fill="#f5f5f5" rx="2"/>
+      
+      <!-- Top switch -->
+      <rect x="18" y="12" width="14" height="18" fill="#e0e0e0" rx="2"/>
+      <rect x="20" y="12" width="4" height="8" fill="#333" rx="1"/>
+      <rect x="26" y="12" width="4" height="8" fill="#333" rx="1"/>
+      
+      <!-- Bottom outlet -->
+      <circle cx="18" cy="42" r="2" fill="#888"/>
+      <circle cx="32" cy="42" r="2" fill="#888"/>
+      <circle cx="18" cy="52" r="2" fill="#888"/>
+      <circle cx="32" cy="52" r="2" fill="#888"/>
+    </g>
+    
+    <text x="50%" y="270" font-size="18" fill="white" text-anchor="middle" font-weight="600">Lighting &amp; Wiring Devices</text>

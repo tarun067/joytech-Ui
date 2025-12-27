@@ -1,0 +1,67 @@
+<div class="container" *ngIf="product">
+  <button class="back-button" (click)="goBack()">← Back</button>
+
+  <div class="product-detail">
+    <div class="product-image-section">
+      <img *ngIf="product.images && product.images.length > 0" [src]="product.images[0]" [alt]="product.name" class="product-image">
+      <div *ngIf="!product.images || product.images.length === 0" class="no-image">No Image Available</div>
+    </div>
+
+    <div class="product-info-section">
+      <h1>{{ product.name }}</h1>
+      
+      <div class="meta-info">
+        <div class="meta-item">
+          <label>Brand:</label>
+          <p>{{ product.brand }}</p>
+        </div>
+        <div class="meta-item">
+          <label>Category:</label>
+          <p>{{ product.category }}</p>
+        </div>
+        <div class="meta-item">
+          <label>Part Number:</label>
+          <p>{{ product.part_number }}</p>
+        </div>
+      </div>
+
+      <div class="description">
+        <h2>Description</h2>
+        <p>{{ product.short_description }}</p>
+      </div>
+
+      <div class="specifications">
+        <h2>Specifications</h2>
+        <p>{{ product.spec_summary }}</p>
+      </div>
+
+      <div *ngIf="product.datasheet_url" class="datasheet">
+        <a [href]="product.datasheet_url" target="_blank" class="datasheet-link">
+          📥 Download Datasheet
+        </a>
+      </div>
+
+      <div class="contact-section">
+        <h2>Request Pricing</h2>
+        <p>For bulk order pricing and availability, contact us:</p>
+        
+        <div class="contact-actions">
+          <a [href]="getWhatsappLink()" target="_blank" class="contact-btn whatsapp-btn">
+            💬 WhatsApp Business
+          </a>
+          <a [href]="getEmailLink()" class="contact-btn email-btn">
+            ✉️ Email Us
+          </a>
+        </div>
+
+        <p class="contact-note" *ngIf="product.contact_note">
+          {{ product.contact_note }}
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container" *ngIf="!product" class="loading">
+  <p>Loading product details...</p>
+</div>

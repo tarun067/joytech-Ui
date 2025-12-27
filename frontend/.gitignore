@@ -1,0 +1,55 @@
+# Angular specific
+.angular/
+dist/
+build/
+
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build cache
+.cache/
+.parcel-cache/
+
+# Babel and webpack cache
+babel-webpack/
+.babel-cache/
+webpack/
+
+# IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Development
+.serverless/
+.fusebox/
+.dynamodb/
+.tern-port

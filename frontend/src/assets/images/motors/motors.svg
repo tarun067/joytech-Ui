@@ -1,0 +1,72 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="grad5" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#27AE60;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#229954;stop-opacity:1" />
+      </linearGradient>
+      <filter id="motorSpin">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="0.5" />
+      </filter>
+    </defs>
+    <rect width="400" height="300" fill="url(#grad5)"/>
+    <circle cx="80" cy="70" r="45" fill="rgba(255,255,255,0.2)"/>
+    <circle cx="340" cy="220" r="55" fill="rgba(255,255,255,0.15)"/>
+    
+    <!-- AC/DC Motor with rotation indicator -->
+    <g transform="translate(100, 80)">
+      <!-- Motor housing/body -->
+      <rect x="10" y="15" width="60" height="50" fill="white" opacity="0.95" rx="3"/>
+      <rect x="12" y="17" width="56" height="46" fill="#f5f5f5" rx="2"/>
+      
+      <!-- Motor shaft and rotor -->
+      <circle cx="40" cy="42" r="22" fill="#27AE60" opacity="0.9"/>
+      <circle cx="40" cy="42" r="18" fill="white" opacity="0.8"/>
+      <circle cx="40" cy="42" r="14" fill="#27AE60" opacity="0.7"/>
+      
+      <!-- Rotor blades (spinning effect) -->
+      <rect x="38" y="28" width="4" height="16" fill="#FFA502" opacity="0.8" transform="rotate(0 40 42)"/>
+      <rect x="38" y="28" width="4" height="16" fill="#FFA502" opacity="0.6" transform="rotate(90 40 42)"/>
+      <rect x="38" y="28" width="4" height="16" fill="#FFA502" opacity="0.4" transform="rotate(180 40 42)"/>
+      
+      <!-- Shaft connections -->
+      <rect x="8" y="40" width="4" height="8" fill="#666"/>
+      <rect x="78" y="40" width="4" height="8" fill="#666"/>
+      
+      <!-- Connection terminals -->
+      <circle cx="16" cy="68" r="2.5" fill="#FFA502"/>
+      <circle cx="64" cy="68" r="2.5" fill="#FFA502"/>
+      <line x1="16" y1="65" x2="16" y2="68" stroke="#FFA502" stroke-width="1"/>
+      <line x1="64" y1="65" x2="64" y2="68" stroke="#FFA502" stroke-width="1"/>
+    </g>
+    
+    <!-- Geared Motor illustration -->
+    <g transform="translate(240, 100)">
+      <!-- Motor body -->
+      <rect x="0" y="0" width="35" height="35" fill="white" opacity="0.95" rx="2"/>
+      <rect x="2" y="2" width="31" height="31" fill="#f5f5f5" rx="1"/>
+      
+      <!-- Main gear (left) -->
+      <circle cx="12" cy="17" r="10" fill="#27AE60" opacity="0.9"/>
+      <circle cx="12" cy="17" r="8" fill="#f5f5f5" opacity="0.8"/>
+      <!-- Gear teeth -->
+      <rect x="10" y="6" width="4" height="2" fill="#27AE60"/>
+      <rect x="10" y="28" width="4" height="2" fill="#27AE60"/>
+      <rect x="1" y="15" width="2" height="4" fill="#27AE60"/>
+      <rect x="23" y="15" width="2" height="4" fill="#27AE60"/>
+      
+      <!-- Secondary gear (right) -->
+      <circle cx="25" cy="24" r="7" fill="#FFA502" opacity="0.9"/>
+      <circle cx="25" cy="24" r="5.5" fill="#f5f5f5" opacity="0.8"/>
+      <!-- Small gear teeth -->
+      <rect x="23" y="16" width="3" height="2" fill="#FFA502"/>
+      <rect x="23" y="32" width="3" height="1" fill="#FFA502"/>
+      <rect x="18" y="22" width="1.5" height="3" fill="#FFA502"/>
+      <rect x="32" y="22" width="1.5" height="3" fill="#FFA502"/>
+    </g>
+    
+    <text x="50%" y="270" font-size="18" fill="white" text-anchor="middle" font-weight="600">Electric Motors: AC, DC &amp; Geared Motors</text>
+    
+    <text x="50%" y="75%" font-size="20" fill="white" text-anchor="middle" font-weight="600">Electric Motors</text>
+    <text x="50%" y="92%" font-size="20" fill="white" text-anchor="middle" font-weight="600">AC, DC &amp; Geared Motors</text>
+    <text x="50%" y="105%" font-size="12" fill="rgba(255,255,255,0.8)" text-anchor="middle">Siemens, ABB, Kirloskar, Crompton</text>
+  </svg>

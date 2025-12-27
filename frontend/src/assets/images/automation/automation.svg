@@ -1,0 +1,74 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#F39C12;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#E67E22;stop-opacity:1" />
+      </linearGradient>
+    </defs>
+    <rect width="400" height="300" fill="url(#grad3)"/>
+    <circle cx="80" cy="70" r="45" fill="rgba(255,255,255,0.2)"/>
+    <circle cx="340" cy="220" r="55" fill="rgba(255,255,255,0.15)"/>
+    
+    <!-- PLC (Programmable Logic Controller) -->
+    <g transform="translate(80, 80)">
+      <!-- Main housing -->
+      <rect x="0" y="0" width="65" height="60" fill="white" opacity="0.95" rx="3"/>
+      <rect x="3" y="3" width="59" height="54" fill="#f5f5f5" rx="2"/>
+      
+      <!-- Display/Screen -->
+      <rect x="8" y="8" width="49" height="20" fill="#0066FF" opacity="0.7" rx="1"/>
+      <rect x="10" y="10" width="45" height="16" fill="#003d99" opacity="0.8" rx="1"/>
+      
+      <!-- LED Indicators -->
+      <circle cx="12" cy="35" r="2" fill="#00FF00" opacity="0.9"/>
+      <circle cx="20" cy="35" r="2" fill="#00FF00" opacity="0.9"/>
+      <circle cx="28" cy="35" r="2" fill="#FFA500" opacity="0.9"/>
+      <circle cx="36" cy="35" r="2" fill="#FF0000" opacity="0.7"/>
+      <circle cx="44" cy="35" r="2" fill="#00FF00" opacity="0.9"/>
+      <circle cx="52" cy="35" r="2" fill="#00FF00" opacity="0.9"/>
+      
+      <!-- Terminal blocks -->
+      <rect x="8" y="42" width="49" height="12" fill="#ddd" rx="1"/>
+      <line x1="12" y1="42" x2="12" y2="54" stroke="#999" stroke-width="0.5"/>
+      <line x1="16" y1="42" x2="16" y2="54" stroke="#999" stroke-width="0.5"/>
+      <line x1="20" y1="42" x2="20" y2="54" stroke="#999" stroke-width="0.5"/>
+      <line x1="24" y1="42" x2="24" y2="54" stroke="#999" stroke-width="0.5"/>
+      <line x1="28" y1="42" x2="28" y2="54" stroke="#999" stroke-width="0.5"/>
+      <line x1="32" y1="42" x2="32" y2="54" stroke="#999" stroke-width="0.5"/>
+      <line x1="36" y1="42" x2="36" y2="54" stroke="#999" stroke-width="0.5"/>
+      <line x1="40" y1="42" x2="40" y2="54" stroke="#999" stroke-width="0.5"/>
+      <line x1="44" y1="42" x2="44" y2="54" stroke="#999" stroke-width="0.5"/>
+      <line x1="48" y1="42" x2="48" y2="54" stroke="#999" stroke-width="0.5"/>
+      <line x1="52" y1="42" x2="52" y2="54" stroke="#999" stroke-width="0.5"/>
+    </g>
+    
+    <!-- Relay/Timer Symbol -->
+    <g transform="translate(230, 95)">
+      <!-- Coil -->
+      <rect x="5" y="0" width="30" height="25" fill="white" opacity="0.95" rx="2"/>
+      <rect x="7" y="2" width="26" height="21" fill="#f5f5f5" rx="1"/>
+      
+      <!-- Coil winding representation -->
+      <circle cx="10" cy="6" r="1.5" fill="#F39C12"/>
+      <circle cx="10" cy="12" r="1.5" fill="#F39C12"/>
+      <circle cx="10" cy="18" r="1.5" fill="#F39C12"/>
+      
+      <circle cx="20" cy="6" r="1.5" fill="#F39C12"/>
+      <circle cx="20" cy="12" r="1.5" fill="#F39C12"/>
+      <circle cx="20" cy="18" r="1.5" fill="#F39C12"/>
+      
+      <!-- Terminal connections -->
+      <line x1="2" y1="12" x2="6" y2="12" stroke="#666" stroke-width="1"/>
+      <line x1="34" y1="12" x2="38" y2="12" stroke="#666" stroke-width="1"/>
+      
+      <!-- Contact indicators -->
+      <rect x="8" y="30" width="6" height="3" fill="#00FF00" opacity="0.8"/>
+      <rect x="18" y="30" width="6" height="3" fill="#FF0000" opacity="0.8"/>
+    </g>
+    
+    <text x="50%" y="270" font-size="18" fill="white" text-anchor="middle" font-weight="600">Industrial Automation &amp; Control Gear</text>
+    
+    <text x="50%" y="75%" font-size="20" fill="white" text-anchor="middle" font-weight="600">Industrial Automation</text>
+    <text x="50%" y="92%" font-size="20" fill="white" text-anchor="middle" font-weight="600">&amp; Control Gear</text>
+    <text x="50%" y="105%" font-size="12" fill="rgba(255,255,255,0.8)" text-anchor="middle">Siemens, ABB, Schneider, Delta</text>
+  </svg>

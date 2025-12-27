@@ -1,0 +1,33 @@
+<div class="container">
+  <div class="category-header">
+    <h1>{{ categoryName }}</h1>
+    <div class="brand-filter" *ngIf="brands.length > 0">
+      <label>Filter by Brand:</label>
+      <select [(ngModel)]="selectedBrand" (change)="filterByBrand(selectedBrand)" class="filter-select">
+        <option value="">All Brands</option>
+        <option *ngFor="let brand of brands" [value]="brand.name">{{ brand.name }}</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="products-grid">
+    <div *ngFor="let product of filteredProducts" class="product-card" (click)="navigateToProduct(product.id)">
+      <div class="product-image">
+        <img *ngIf="product.images && product.images.length > 0" [src]="product.images[0]" [alt]="product.name">
+        <div *ngIf="!product.images || product.images.length === 0" class="no-image">No Image</div>
+      </div>
+      <div class="product-info">
+        <h3>{{ product.name }}</h3>
+        <p class="brand">{{ product.brand }}</p>
+        <p class="description">{{ product.short_description }}</p>
+        <div class="cta-section">
+          <button class="cta-button">Contact for Pricing</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="filteredProducts.length === 0" class="no-products">
+    <p>No products found for the selected filter.</p>
+  </div>
+</div>

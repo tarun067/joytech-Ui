@@ -1,0 +1,60 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#9B59B6;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#8E44AD;stop-opacity:1" />
+      </linearGradient>
+    </defs>
+    <rect width="400" height="300" fill="url(#grad2)"/>
+    <circle cx="80" cy="70" r="45" fill="rgba(255,255,255,0.2)"/>
+    <circle cx="340" cy="220" r="55" fill="rgba(255,255,255,0.15)"/>
+    
+    <!-- Circuit breaker panel -->
+    <g transform="translate(100, 80)">
+      <!-- Panel box -->
+      <rect x="0" y="0" width="200" height="100" fill="white" rx="3" opacity="0.95"/>
+      <rect x="5" y="5" width="190" height="90" fill="#f8f9fa" rx="2"/>
+      
+      <!-- Row 1 - Left -->
+      <rect x="20" y="15" width="32" height="28" fill="#e8e8e8" rx="2"/>
+      <circle cx="28" cy="18" r="2" fill="#666"/>
+      <circle cx="44" cy="18" r="2" fill="#666"/>
+      <rect x="22" y="25" width="6" height="12" fill="#9B59B6" opacity="0.9"/>
+      <rect x="36" y="25" width="6" height="12" fill="#9B59B6" opacity="0.9"/>
+      
+      <!-- Row 1 - Right -->
+      <rect x="70" y="15" width="32" height="28" fill="#e8e8e8" rx="2"/>
+      <circle cx="78" cy="18" r="2" fill="#666"/>
+      <circle cx="94" cy="18" r="2" fill="#666"/>
+      <rect x="72" y="25" width="6" height="12" fill="#9B59B6" opacity="0.9"/>
+      <rect x="86" y="25" width="6" height="12" fill="#9B59B6" opacity="0.9"/>
+      
+      <!-- Row 2 - Left -->
+      <rect x="20" y="55" width="32" height="28" fill="#e8e8e8" rx="2"/>
+      <circle cx="28" cy="58" r="2" fill="#666"/>
+      <circle cx="44" cy="58" r="2" fill="#666"/>
+      <rect x="22" y="65" width="6" height="12" fill="#9B59B6" opacity="0.9"/>
+      <rect x="36" y="65" width="6" height="12" fill="#9B59B6" opacity="0.9"/>
+      
+      <!-- Row 2 - Right -->
+      <rect x="70" y="55" width="32" height="28" fill="#e8e8e8" rx="2"/>
+      <circle cx="78" cy="58" r="2" fill="#666"/>
+      <circle cx="94" cy="58" r="2" fill="#666"/>
+      <rect x="72" y="65" width="6" height="12" fill="#9B59B6" opacity="0.9"/>
+      <rect x="86" y="65" width="6" height="12" fill="#9B59B6" opacity="0.9"/>
+      
+      <!-- Earth ground symbol -->
+      <rect x="135" y="45" width="2" height="20" fill="white" opacity="0.6"/>
+      <line x1="125" y1="65" x2="145" y2="65" stroke="white" stroke-width="2" opacity="0.6"/>
+      <line x1="130" y1="70" x2="140" y2="70" stroke="white" stroke-width="1.5" opacity="0.5"/>
+      <line x1="133" y1="75" x2="137" y2="75" stroke="white" stroke-width="1" opacity="0.4"/>
+    </g>
+      <rect x="52" y="20" width="6" height="8" fill="#9B59B6" opacity="0.7"/>
+      <rect x="62" y="20" width="6" height="8" fill="#9B59B6" opacity="0.7"/>
+      <rect x="72" y="20" width="6" height="8" fill="#9B59B6" opacity="0.7"/>
+    </g>
+    
+    <text x="50%" y="75%" font-size="20" fill="white" text-anchor="middle" font-weight="600">Switchgear &amp; Circuit</text>
+    <text x="50%" y="92%" font-size="20" fill="white" text-anchor="middle" font-weight="600">Protection Solutions</text>
+    <text x="50%" y="105%" font-size="12" fill="rgba(255,255,255,0.8)" text-anchor="middle">ABB, Siemens, Schneider, L&amp;T</text>
+  </svg>
